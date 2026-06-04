@@ -10,7 +10,6 @@ function App() {
   return (
     <>
       <section id="center">
-        Abdul is here to help you get started with Vite and React! This is a simple template to kickstart your project. Feel free to explore the documentation and connect with the community for support and resources..
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
